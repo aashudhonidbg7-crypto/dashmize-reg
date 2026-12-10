@@ -1,0 +1,1 @@
+window.DASHMIZE_ARCHIVE = []; // Verified records must be loaded from backend.
